@@ -1,0 +1,21 @@
+# Django
+emp_crud/db.sqlite3
+emp_crud/media/
+emp_crud/**/__pycache__/
+emp_crud/*.pyc
+
+# Python env
+apienv/
+env/
+venv/
+
+# React
+emp_client/node_modules/
+emp_client/dist/
+
+# Environment variables
+*.env
+
+# VS Code / system
+.vscode/
+.DS_Store
