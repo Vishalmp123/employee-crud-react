@@ -12,7 +12,6 @@ export default function App() {
     name: "",age: "",email: "",designation: "",picture: null,
   });
 
-  // FETCH
   const fetchEmployees = async () => {
     const res = await axios.get(API);
     setEmployees(res.data);
@@ -22,7 +21,6 @@ export default function App() {
     fetchEmployees();
   }, []);
 
-  // OPEN ADD
   const openAdd = () => {
     setEditing(null);
     setForm({
@@ -31,7 +29,6 @@ export default function App() {
     setShowModal(true);
   };
 
-  // OPEN EDIT
   const openEdit = (emp) => {
     setEditing(emp);
     setForm({
@@ -44,7 +41,6 @@ export default function App() {
     setShowModal(true);
   };
 
-  // HANDLE INPUT
   const handleChange = (e) => {
     const { name, value, files } = e.target;
 
@@ -55,7 +51,8 @@ export default function App() {
     }
   };
 
-  // SUBMIT
+
+
   const handleSubmit = async () => {
     const formData = new FormData();
 
@@ -80,7 +77,10 @@ export default function App() {
     fetchEmployees();
   };
 
-  // DELETE
+
+
+
+
   const handleDelete = async (id) => {
     await axios.delete(API + id + "/");
     fetchEmployees();
@@ -94,7 +94,7 @@ export default function App() {
         Add Employee
       </button>
 
-      {/* TABLE */}
+
       <table className="table table-bordered table-striped">
         <thead className="table-secondary">
           <tr>
@@ -131,7 +131,8 @@ export default function App() {
         </tbody>
       </table>
 
-      {/* MODAL */}
+
+
       {showModal && (
         <div className="modal show fade d-block" tabIndex="-1">
           <div className="modal-dialog">
